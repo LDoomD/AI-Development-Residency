@@ -1,5 +1,7 @@
 # Handoff: Week 4 step 5, plan Epic 1's screens next (2026-11-25, sixteenth report)
 
+> **Replaced by:** `Resources/Week_4/Dog Feeding Reports/dogfood-2026-11-30-handoff-week-4-step-6-adrs-next.md` (2026-11-30, seventeenth report). Use that report as the start point for new chats.
+
 Replaces: `Resources/Week_4/Dog Feeding Reports/dogfood-2026-11-25-handoff-week-4-step-5-after-foundation-plan.md`. What changed: the architecture plan now covers the foundation and Epic 3 (merged), the UX laws reference was added to the project's UX skill, and the owner said step 5 is not finished until the other epics are planned. Every path in this report starts at the top folder of the course repository (`AI Developer Residency `). Paths for the app repository are written in plain text because that repository sits outside this one.
 
 > Paste to start: "Read this handoff report, then the Week 4 reference report and the files in section 8. Confirm in a few short, plain sentences where we are, using only my Build and Launch Checklist and its four groups. Run git fetch in both repositories and tell me whether any pull request is open. Then start planning Epic 1's screens with me, one question at a time, using the ux-ui-design-review skill. Short sentences. Name the file or command behind every fact. Never make anything up. Ask before Firecrawl, Chrome or the browser pane."
