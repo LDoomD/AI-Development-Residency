@@ -8,8 +8,9 @@
 **[Claude]** = Claude does it. **[You]** = only you can do it. **[Both]** = Claude does it, you check it.
 
 ## Decided (owner, 2026-11-18)
-**The app lives in `LDoomD/Week-3---Caregiving-Coordinator`.** It is the repository you made in Week 2, and it is empty today. Your research and documents stay in `AI-Development-Residency`.
-The course says this repository is public, so **no secret keys and fake data only.**
+**The app lives in `LDoomD/Week_4_Caregiving-Coordinator`.** It is the repository you made in Week 2. GitHub first named it `Week-3---Caregiving-Coordinator` (created 2026-11-16). You renamed it, and it is private. GitHub still sends the old name to the new one, because it is the same repository. It was empty when Week 4 began. Your research and documents stay in `AI-Development-Residency`.
+(Fixed 2026-12-09: this line used to name the old repository name and say it was empty.)
+The course's safety checklist says the repository is public. Yours is private. **No secret keys and fake data only** either way.
 When Claude sets up the folders in step 4, it follows best practices for the folder design and shows you the layout first.
 
 ## Part 1: Accounts and tools
