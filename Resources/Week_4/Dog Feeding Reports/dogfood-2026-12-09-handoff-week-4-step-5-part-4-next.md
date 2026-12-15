@@ -2,6 +2,8 @@
 
 Replaces: `Resources/Week_4/Dog Feeding Reports/dogfood-2026-12-09-handoff-week-4-step-6-adrs-next.md` (report 18) as the start point. Report 19, `Resources/Week_4/Dog Feeding Reports/dogfood-2026-12-09-handoff-week-4-figma-section-reference.md`, is not replaced. It stays as the reference for the teacher's Figma board. What changed since report 18: the owner picked option A (Transaction Scripts) for business rules, and part 5 of the architecture plan was filled and sent as app pull request 9. The owner confirmed the web app. The Figma Week 4 section was read in full and saved. Every path in this report starts at the top folder of the course repository (`AI Developer Residency `). Paths in the app repository are written in plain text because that repository sits outside this one.
 
+Replaced by: `Resources/Week_4/Dog Feeding Reports/dogfood-2026-12-15-handoff-week-4-step-5-part-4-next.md` (report 21) as the start point. Both pull requests named here as open (app 9 and course 107) are now merged.
+
 > Paste to start: "Read this handoff report. Run git fetch in both repositories and tell me whether any pull request is open and whether app pull request 9 is merged. In a few short, plain sentences, say where we are using only my Build and Launch Checklist step numbers. Then ask me which part of the architecture plan I mean by 'part 4', and ask the one A or B for how the scripts reach the database. Short sentences. Name the file or command behind every fact. Never make anything up. Ask before Firecrawl, Chrome or the browser pane. Ask before moving any card on my Notion Kanban board."
 
 ## 0. Start here
