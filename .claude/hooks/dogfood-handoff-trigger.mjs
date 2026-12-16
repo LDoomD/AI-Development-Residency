@@ -52,7 +52,11 @@ const RECEIVE = new RegExp(
 );
 
 // Session ending (also the typo "warp up"). Routes to the project's wrap-up skill.
-const WRAP = /\b((wrap|warp)(ping)?([- ]| (this|it|things|everything) )up|call(ing)? it (a day|a night|for (today|tonight))|done for (today|tonight|the day))\b/i;
+const WRAP = /\b((wrap|warp)(ping)?([- ]| (this|it|things|everything) )up|that'?s a wrap|(it'?s )?a wrap for (today|tonight|the day)|call(ing)? it (a day|a night|for (today|tonight))|done for (today|tonight|the day))\b/i;
+
+// An explicit ask to WRITE a handoff ("create a very nicely detailed handoff report"). It must beat RECEIVE,
+// because such a message often also says "where we left off" while describing what the report should hold.
+const WRITE_VERB = /\b(write|make|give|create)\b[^.\n]{0,40}\bhand-?off\b/i;
 
 const WRITE = new RegExp(
   [
@@ -67,8 +71,9 @@ const WRITE = new RegExp(
 );
 
 let mode = null;
-if (RECEIVE.test(text)) mode = "receive";
-else if (WRAP.test(text)) mode = "wrap";
+if (WRAP.test(text)) mode = "wrap";
+else if (WRITE_VERB.test(text)) mode = "write";
+else if (RECEIVE.test(text)) mode = "receive";
 else if (WRITE.test(text)) mode = "write";
 if (!mode) process.exit(0);
 
