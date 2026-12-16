@@ -23,6 +23,7 @@ const FIRES = {
     "I need a handoff before I clear",
     "write me the report i'll feed you tomorrow",
     "can you write up a dogfood doc for the next milestone",
+    "create a very nicely detailed handoff report of everything we did and where we left off",
   ],
   receive: [
     "read this handoff",
@@ -38,6 +39,10 @@ const FIRES = {
     "done for today",
     "wrap this up so i can start fresh in the morning",
     "let's wrap it up",
+    "That's a wrap for today",
+    "thats a wrap",
+    "that's a wrap for today, and create a very nicely detailed handoff report. where we left off",
+    "ok a wrap for tonight",
   ],
 };
 
